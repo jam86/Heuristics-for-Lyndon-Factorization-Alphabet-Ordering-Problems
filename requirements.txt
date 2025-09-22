@@ -1,0 +1,5 @@
+setuptools
+matplotlib==3.7.3
+seaborn
+ptitptince
+numpy
