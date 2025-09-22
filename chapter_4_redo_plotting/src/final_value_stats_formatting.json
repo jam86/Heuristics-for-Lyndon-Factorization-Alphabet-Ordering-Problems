@@ -1,0 +1,16 @@
+{
+	"options": {
+		"sci_rounding": ""
+	},
+	"row_label_rename": {
+		"Insert1": "Insertion",
+		"Insert3": "Insertion (3)",
+		"Insertp": "Insertion Poisson",
+		"ModDuvals1": "LF-inspired",
+		"ModDuvals3": "LF-inspired (3)",
+		"ModDuvalsp": "LF-inspired Poisson",
+		"Swap1": "Swap",
+		"Swap3": "Swap (3)",
+		"Swapp": "Swap Poisson"
+	}
+}

@@ -1,0 +1,35 @@
+{
+    "MinFactor": [
+        [
+            "Insertp",
+            "Insert1"
+        ],
+        [
+            "Insertp",
+            "Swapp"
+        ],
+        [
+            "Insertp",
+            "Swap1"
+        ],
+        [
+            "Swap3",
+            "Insert3"
+        ],
+        [
+            "Insert1",
+            "Swap1"
+        ],
+        [
+            "Swapp",
+            "Swap1"
+        ]
+    ],
+    "Stdev": [],
+    "MaxMinDiff": [
+        [
+            "Swap3",
+            "Insert3"
+        ]
+    ]
+}

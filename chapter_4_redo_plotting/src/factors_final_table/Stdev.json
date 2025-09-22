@@ -1,0 +1,65 @@
+{
+    "Insert1Stdev": {
+        "min": 2,
+        "max": 28,
+        "median": 2,
+        "mean": 3.456,
+        "std": 2.468
+    },
+    "Insert3Stdev": {
+        "min": 2,
+        "max": 28,
+        "median": 2,
+        "mean": 2.722,
+        "std": 1.588
+    },
+    "InsertpStdev": {
+        "min": 2,
+        "max": 23,
+        "median": 2,
+        "mean": 3.007,
+        "std": 2.016
+    },
+    "ModDuvals1Stdev": {
+        "min": 2,
+        "max": 16,
+        "median": 4,
+        "mean": 4.552,
+        "std": 2.408
+    },
+    "ModDuvals3Stdev": {
+        "min": 2,
+        "max": 15,
+        "median": 4,
+        "mean": 4.555,
+        "std": 2.516
+    },
+    "ModDuvalspStdev": {
+        "min": 2,
+        "max": 17,
+        "median": 3,
+        "mean": 4.061,
+        "std": 2.516
+    },
+    "Swap1Stdev": {
+        "min": 2,
+        "max": 28,
+        "median": 2,
+        "mean": 3.014,
+        "std": 1.993
+    },
+    "Swap3Stdev": {
+        "min": 2,
+        "max": 26,
+        "median": 2,
+        "mean": 2.559,
+        "std": 1.32
+    },
+    "SwappStdev": {
+        "min": 2,
+        "max": 28,
+        "median": 2,
+        "mean": 2.731,
+        "std": 1.612
+    }
+}

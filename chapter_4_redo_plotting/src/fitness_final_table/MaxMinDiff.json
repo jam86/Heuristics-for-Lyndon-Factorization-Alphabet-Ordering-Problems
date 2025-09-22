@@ -1,0 +1,65 @@
+{
+    "Insert1MaxMinDiff": {
+        "min": 0,
+        "max": 78,
+        "median": 2,
+        "mean": 3.227,
+        "std": 4.108
+    },
+    "Insert3MaxMinDiff": {
+        "min": 0,
+        "max": 79,
+        "median": 1,
+        "mean": 2.034,
+        "std": 2.802
+    },
+    "InsertpMaxMinDiff": {
+        "min": 0,
+        "max": 74,
+        "median": 2,
+        "mean": 2.498,
+        "std": 3.215
+    },
+    "ModDuvals1MaxMinDiff": {
+        "min": 0,
+        "max": 396,
+        "median": 15,
+        "mean": 18.263,
+        "std": 18.148
+    },
+    "ModDuvals3MaxMinDiff": {
+        "min": 0,
+        "max": 396,
+        "median": 16,
+        "mean": 22.051,
+        "std": 23.463
+    },
+    "ModDuvalspMaxMinDiff": {
+        "min": 0,
+        "max": 416,
+        "median": 13,
+        "mean": 18.895,
+        "std": 22.121
+    },
+    "Swap1MaxMinDiff": {
+        "min": 0,
+        "max": 89,
+        "median": 2,
+        "mean": 2.911,
+        "std": 3.845
+    },
+    "Swap3MaxMinDiff": {
+        "min": 0,
+        "max": 70,
+        "median": 1,
+        "mean": 1.979,
+        "std": 2.441
+    },
+    "SwappMaxMinDiff": {
+        "min": 0,
+        "max": 62,
+        "median": 2,
+        "mean": 2.315,
+        "std": 2.721
+    }
+}

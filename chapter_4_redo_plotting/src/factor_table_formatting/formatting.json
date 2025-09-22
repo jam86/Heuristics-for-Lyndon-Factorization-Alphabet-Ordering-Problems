@@ -1,0 +1,37 @@
+{
+	"options": [
+		"combine_mean_std"
+	],
+	
+	"row_label_rename": {
+		"Swap1Stdev": "Swap",
+		"Swap3Stdev": "Swap (3)",
+		"SwappStdev": "Swap Poisson",
+		"Insert1Stdev": "Insert",
+		"Insert3Stdev": "Insert (3)",
+		"InsertpStdev": "Insert Poisson",
+		"ModDuvals1Stdev": "LF-inspired",
+		"ModDuvals3Stdev": "LF-inspired (3)",
+		"ModDuvalspStdev": "LF-inspired Poisson",
+		
+		"Swap1MaxMinDiff": "Swap",
+		"Swap3MaxMinDiff": "Swap (3)",
+		"SwappMaxMinDiff": "Swap Poisson",
+		"Insert1MaxMinDiff": "Insert",
+		"Insert3MaxMinDiff": "Insert (3)",
+		"InsertpMaxMinDiff": "Insert Poisson",
+		"ModDuvals1MaxMinDiff": "LF-inspired",
+		"ModDuvals3MaxMinDiff": "LF-inspired (3)",
+		"ModDuvalspMaxMinDiff": "LF-inspired Poisson",
+		
+		"Swap1MinFactor": "Swap",
+		"Swap3MinFactor": "Swap (3)",
+		"SwappMinFactor": "Swap Poisson",
+		"Insert1MinFactor": "Insert",
+		"Insert3MinFactor": "Insert (3)",
+		"InsertpMinFactor": "Insert Poisson",
+		"ModDuvals1MinFactor": "LF-inspired",
+		"ModDuvals3MinFactor": "LF-inspired (3)",
+		"ModDuvalspMinFactor": "LF-inspired Poisson"
+	}
+}

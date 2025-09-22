@@ -1,0 +1,65 @@
+{
+    "Insert1MinFactor": {
+        "min": 1,
+        "max": 3,
+        "median": 1,
+        "mean": 1.103,
+        "std": 0.307
+    },
+    "Insert3MinFactor": {
+        "min": 1,
+        "max": 4,
+        "median": 1,
+        "mean": 1.091,
+        "std": 0.291
+    },
+    "InsertpMinFactor": {
+        "min": 1,
+        "max": 4,
+        "median": 1,
+        "mean": 1.101,
+        "std": 0.305
+    },
+    "ModDuvals1MinFactor": {
+        "min": 1,
+        "max": 7,
+        "median": 2,
+        "mean": 1.974,
+        "std": 0.644
+    },
+    "ModDuvals3MinFactor": {
+        "min": 1,
+        "max": 8,
+        "median": 2,
+        "mean": 1.917,
+        "std": 0.7
+    },
+    "ModDuvalspMinFactor": {
+        "min": 1,
+        "max": 6,
+        "median": 2,
+        "mean": 1.755,
+        "std": 0.653
+    },
+    "Swap1MinFactor": {
+        "min": 1,
+        "max": 4,
+        "median": 1,
+        "mean": 1.099,
+        "std": 0.303
+    },
+    "Swap3MinFactor": {
+        "min": 1,
+        "max": 4,
+        "median": 1,
+        "mean": 1.092,
+        "std": 0.293
+    },
+    "SwappMinFactor": {
+        "min": 1,
+        "max": 4,
+        "median": 1,
+        "mean": 1.097,
+        "std": 0.3
+    }
+}
