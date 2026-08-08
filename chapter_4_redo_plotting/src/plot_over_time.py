@@ -11,7 +11,7 @@ import matplotlib.pyplot as plt
 fname_matcher = re.compile(r"(GCF.*_protein)(.*)")
 
 
-def plot_filled_region(_upper_bound, _lower_bound, plot_line_vals, label_bounds, label_line):
+def plot_filled_region(_upper_bound, _lower_bound, _upper_bound_2, _lower_bound_2, plot_line_vals, label_bounds, label_bound_2, label_line):
 	upper_bound = _upper_bound
 	lower_bound = _lower_bound
 	
@@ -23,6 +23,8 @@ def plot_filled_region(_upper_bound, _lower_bound, plot_line_vals, label_bounds,
 			label=label_line, color='green')
 	plt.fill_between(range(len(plot_line_vals)), lower_bound, upper_bound, facecolor='lime', alpha=0.5,
 			label=label_bounds) #label="__nolabel__")
+	plt.fill_between(range(len(plot_line_vals)), _lower_bound_2, _upper_bound_2, facecolor='darkgreen', alpha=0.5,
+			label=label_bound_2) #label="__nolabel__")
 
 	"""
 	plt.fill_between(range(len(plot_line_vals)), upper_bound, plot_line_vals,
@@ -31,7 +33,7 @@ def plot_filled_region(_upper_bound, _lower_bound, plot_line_vals, label_bounds,
 					alpha=0.5)"""
 
 
-def plot(fname, upper, lower, data, l1, l2, out_path, subdir, y_label):
+def plot(fname, upper, lower, upper_2, lower_2, data, l1, l2, l3, out_path, subdir, y_label):
 	out_dir = os.path.join(out_path, subdir)
 	try:
 		os.mkdir(out_dir)
@@ -41,7 +43,7 @@ def plot(fname, upper, lower, data, l1, l2, out_path, subdir, y_label):
 	plt.clf()
 	plt.figure(figsize=(8, 6), dpi=300)
 	
-	plot_filled_region(upper, lower, data, l1, l2)
+	plot_filled_region(upper, lower, upper_2, lower_2, data, l1, l3, l2)
 
 	matches = fname_matcher.match(fname)
 	fname_name = matches.group(1)
@@ -118,6 +120,10 @@ def expand(data, expected_iters):
 def load_data_for_files(_files, base_out, y_label):
 	for fpath in _files:
 		fname = os.path.basename(fpath).replace(".json.gz", "")
+		try:
+			os.mkdir(base_out)
+		except:
+			pass
 		
 		with open(fpath, "rb") as f:
 			with gzip.open(f, "rt") as gzf:
@@ -128,15 +134,21 @@ def load_data_for_files(_files, base_out, y_label):
 				all_seed_data["stdev"] = expand(all_seed_data["stdev"], data["expected_iters"])
 				all_seed_data["mean"] = expand(all_seed_data["mean"], data["expected_iters"])
 				
-				upper_ys = [m+s for s,m in zip(all_seed_data["stdev"]["ys"], all_seed_data["mean"]["ys"])]
-				lower_ys = [m-s for s,m in zip(all_seed_data["stdev"]["ys"], all_seed_data["mean"]["ys"])]
+				#upper_ys = [m+s for s,m in zip(all_seed_data["stdev"]["ys"], all_seed_data["mean"]["ys"])]
+				#lower_ys = [m-s for s,m in zip(all_seed_data["stdev"]["ys"], all_seed_data["mean"]["ys"])]
+				# q1 data is smaller than q3, max and min is also in the dataset
+				upper_ys = expand(all_seed_data["max"], data["expected_iters"])["ys"]
+				lower_ys = expand(all_seed_data["min"], data["expected_iters"])["ys"]
+				upper_ys2 = expand(all_seed_data["q3"], data["expected_iters"])["ys"]
+				lower_ys2 = expand(all_seed_data["q1"], data["expected_iters"])["ys"]
 				plot_data = all_seed_data["mean"]["ys"]
-				plot(fname, upper_ys, lower_ys, plot_data, "Stdev of values all seeds", "Mean of values all seeds", base_out, "plot", y_label)
+				l3 = "Interquartile range (q3-q1)"
+				l1 = "Range"
+				plot(fname, upper_ys, lower_ys, upper_ys2, lower_ys2, plot_data, l1, "Mean of values all seeds", l3, base_out, "plot", y_label)
 				
 				# cant see much on the plots, crop to the first 10k and check too
-				plot(fname + " crop 10k", upper_ys[:10000], lower_ys[:10000], plot_data[:10000], "Stdev of values all seeds", "Mean of values all seeds", base_out, "crop 10k", y_label)
-				
-				plot(fname + " crop 1k", upper_ys[:1000], lower_ys[:1000], plot_data[:1000], "Stdev of values all seeds", "Mean of values all seeds", base_out, "crop 1k", y_label)
+				plot(fname + " crop 10k", upper_ys[:10000], lower_ys[:10000], upper_ys2[:10000], lower_ys2[:10000], plot_data[:10000], l1, "Mean of values all seeds", l3, base_out, "crop 10k", y_label)
+				plot(fname + " crop 1k", upper_ys[:1000], lower_ys[:1000], upper_ys2[:1000], lower_ys2[:1000], plot_data[:1000], l1, "Mean of values all seeds", l3, base_out, "crop 1k", y_label)
 
 if __name__ == "__main__":
 	files = glob.glob("../out_over_time_jar/fitness/*.gz")

@@ -1,0 +1,101 @@
+{
+    "Insert1": {
+        "Insert1": null,
+        "Insert3": 0.0,
+        "Insertp": 2.3869241143003805e-182,
+        "ModDuvals1": 0.0,
+        "ModDuvals3": 0.0,
+        "ModDuvalsp": 0.0,
+        "Swap1": 2.791613346070209e-17,
+        "Swap3": 0.0,
+        "Swapp": 2.8348832629353866e-226
+    },
+    "Insert3": {
+        "Insert1": 0.0,
+        "Insert3": null,
+        "Insertp": 1.1035985274940159e-122,
+        "ModDuvals1": 0.0,
+        "ModDuvals3": 0.0,
+        "ModDuvalsp": 0.0,
+        "Swap1": 0.0,
+        "Swap3": 0.32772443826273023,
+        "Swapp": 3.7243895500131713e-109
+    },
+    "Insertp": {
+        "Insert1": 2.3869241143003805e-182,
+        "Insert3": 1.1035985274940159e-122,
+        "Insertp": null,
+        "ModDuvals1": 0.0,
+        "ModDuvals3": 0.0,
+        "ModDuvalsp": 0.0,
+        "Swap1": 6.84015214004803e-99,
+        "Swap3": 2.5849900482983033e-103,
+        "Swapp": 0.82062078054375
+    },
+    "ModDuvals1": {
+        "Insert1": 0.0,
+        "Insert3": 0.0,
+        "Insertp": 0.0,
+        "ModDuvals1": null,
+        "ModDuvals3": 0.0,
+        "ModDuvalsp": 8.60114464024325e-84,
+        "Swap1": 0.0,
+        "Swap3": 0.0,
+        "Swapp": 0.0
+    },
+    "ModDuvals3": {
+        "Insert1": 0.0,
+        "Insert3": 0.0,
+        "Insertp": 0.0,
+        "ModDuvals1": 0.0,
+        "ModDuvals3": null,
+        "ModDuvalsp": 2.7401470887179467e-81,
+        "Swap1": 0.0,
+        "Swap3": 0.0,
+        "Swapp": 0.0
+    },
+    "ModDuvalsp": {
+        "Insert1": 0.0,
+        "Insert3": 0.0,
+        "Insertp": 0.0,
+        "ModDuvals1": 8.60114464024325e-84,
+        "ModDuvals3": 2.7401470887179467e-81,
+        "ModDuvalsp": null,
+        "Swap1": 0.0,
+        "Swap3": 0.0,
+        "Swapp": 0.0
+    },
+    "Swap1": {
+        "Insert1": 2.791613346070209e-17,
+        "Insert3": 0.0,
+        "Insertp": 6.84015214004803e-99,
+        "ModDuvals1": 0.0,
+        "ModDuvals3": 0.0,
+        "ModDuvalsp": 0.0,
+        "Swap1": null,
+        "Swap3": 0.0,
+        "Swapp": 4.762056106480116e-131
+    },
+    "Swap3": {
+        "Insert1": 0.0,
+        "Insert3": 0.32772443826273023,
+        "Insertp": 2.5849900482983033e-103,
+        "ModDuvals1": 0.0,
+        "ModDuvals3": 0.0,
+        "ModDuvalsp": 0.0,
+        "Swap1": 0.0,
+        "Swap3": null,
+        "Swapp": 9.52393745918113e-90
+    },
+    "Swapp": {
+        "Insert1": 2.8348832629353866e-226,
+        "Insert3": 3.7243895500131713e-109,
+        "Insertp": 0.82062078054375,
+        "ModDuvals1": 0.0,
+        "ModDuvals3": 0.0,
+        "ModDuvalsp": 0.0,
+        "Swap1": 4.762056106480116e-131,
+        "Swap3": 9.52393745918113e-90,
+        "Swapp": null
+    }
+}

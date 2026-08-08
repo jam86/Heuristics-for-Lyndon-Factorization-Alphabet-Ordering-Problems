@@ -1,14 +1,11 @@
 package org.example;
 
-import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.HashMap;
-import java.util.PrimitiveIterator;
+import java.util.*;
 import java.util.concurrent.ExecutionException;
 import java.util.concurrent.Future;
 
-class ProcessThresholdJob implements Runnable, Comparable<ProcessThresholdJob> {
-    private final int seq;
+public class ProcessThresholdJob implements Runnable, Comparable<ProcessThresholdJob> {
+    public final int seq;
     private final ParseResult result_input;
     public boolean completed;
     private Future<?> future;
@@ -30,7 +27,8 @@ class ProcessThresholdJob implements Runnable, Comparable<ProcessThresholdJob> {
         HashMap<String, ArrayList<Integer>> time_to_threshold_data = new HashMap<>();
         HashMap<String, ArrayList<Double>> fitness_at_threshold_data = new HashMap<>();
 
-        for (String part_name : input_data.keySet()) {
+        for (Iterator<String> iter = input_data.keySet().stream().sorted().iterator(); iter.hasNext(); ) {
+            String part_name = iter.next();
             OverTimeData<Integer, Double> part_data = input_data.get(part_name);
 
             Double final_val = part_data.ys.get(part_data.ys.size() - 1);

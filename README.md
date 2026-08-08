@@ -22,6 +22,8 @@ to lyndon_factor_experiments_new/src and apply the patch in that directory.
 
 Eg: `patch Duval.java Duval.java.patch -o Duval.java`
 
+Also apply PtitPrince.py.diff to the [library](https://github.com/pog87/PtitPrince).
+
 ## Poisson
 
 Table 4.1 and Figure 4.1 are formed using
@@ -42,7 +44,7 @@ This requires compiling the jar file in lyndon_factor_experiments_new.
 Output of this is in chapter_4_redo_plotting/out 1 genome.
 
 Compile the jar file in processing.
-Output from this is in chapter_4_redo_plotting/out jar processing,
+Output from this is in chapter_4_redo_plotting/out_jar_processing,
 chapter_4_redo_plotting/out_over_time_jar.
 
 ### Tables in Section 4.4.1.1, Table 4.5, 4.6, 4.7, 4.8, 4.9
@@ -60,6 +62,7 @@ Output is the same directory, final_value_stats. Use make_table.py
 passing the formatting file final_value_stats_formatting.json to form
 the tables in the appendix. not_reject_summary.json contains the pairs
 which are not rejected for the test.
+Files with wx\_ are the non corrected values.
 
 ### Over time plots, Figures 4.2, 4.3
 
@@ -72,6 +75,10 @@ Use plot_rainclouds.sh. Output is in split and split_plot.
 Uses out jar processing directory from the processed data.
 
 ### Table 4.10
+
+These values come from the file single genome processing output.
+
+### Table 4.11
 
 This table is formed from various json files in
 lyndon_factor_experiments_new/experiments. Use each run*.sh in turn.
@@ -88,22 +95,22 @@ This is in chapter_4_redo_plotting as:
 out90-stdev, out90-maxmin, out90-min.
 Processing is as: chapter_4_redo_plotting/processing_90_genomes.
 
-### Table 4.11
+### Table 4.12
 
-Uses the same script as table 4.10.
+Uses the same script as table 4.11.
 
-### Figure 4.6, 4.7
+### Figure 4.6, 4.7, 4.8, 4.9
 
 Use plot_rainclouds_90.sh. Requires processing_90_genomes from
 processing after collecting the data for the 90 genome set.
 See this in chapter_4_redo_plotting/processing_90_genomes.
 
 Output is joined_data_90, split_plot_90, joined_data_90_stats.
-Plots are split_plot_90/time/*.png for 4.6, split_plot_90/fitness/*.png
+Plots are split_plot_90/time/.../*.png for 4.6, split_plot_90/fitness/.../*.png
 for 4.7.
 
-### Table 4.12
+### Table 4.13
 
 Use plot_rainclouds_90.sh as above. Use make_table.py with the json
 files in joined_data_90_stats.
-
+Use the time_* files.

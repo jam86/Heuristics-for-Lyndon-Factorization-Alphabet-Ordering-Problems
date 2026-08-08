@@ -7,12 +7,17 @@ import json
 import numpy as np
 
 def make_stats(vs):
+	vs2 = []
+	for x in vs:
+		if x is None or np.isnan(x):
+			continue
+		vs2.append(x)
 	return {
-		"q1": np.quantile(vs, 0.25),
-		"q3": np.quantile(vs, 0.75),
-		"median": np.median(vs),
-		"mean": np.mean(vs),
-		"std": np.std(vs)
+		"q1": np.quantile(vs2, 0.25),
+		"q3": np.quantile(vs2, 0.75),
+		"median": np.median(vs2),
+		"mean": np.mean(vs2),
+		"std": np.std(vs2)
 	}
 
 if __name__ == "__main__":

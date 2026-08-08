@@ -3,7 +3,7 @@ package org.example;
 import java.util.ArrayList;
 import java.util.HashMap;
 
-class ProcessingThresholdResult {
+public class ProcessingThresholdResult {
     public final HashMap<String, ArrayList<Double>> fitness_at_threshold;
     public final HashMap<String, ArrayList<Integer>> time_to_threshold;
     public final ArrayList<Double> final_values;

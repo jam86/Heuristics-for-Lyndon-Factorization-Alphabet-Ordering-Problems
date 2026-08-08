@@ -1,0 +1,29 @@
+99d98
+<         self.hue_order = hue_order
+355,359d353
+<         do_no_overplot_violins = False
+<         if "split_plot" in kws.keys():
+<             do_no_overplot_violins = kws["split_plot"]
+<             del kws["split_plot"]
+< 
+412,425d405
+<                 voffset = 0
+<                 num_levels = 1
+< 
+<                 if "hue" in self.variables and do_no_overplot_violins:
+<                     hue_level = group_name[1] if isinstance(group_name, tuple) else None
+<                     hue_levels = self.var_levels.get("hue", [])
+<                     hue_idx = list(hue_levels).index(hue_level) if hue_level in hue_levels else 0
+<                     num_levels = len(list(hue_levels))
+<                     # index is reversed
+<                     hue_idx = np.abs(hue_idx - (num_levels - 1))
+<                     voffset = .35 / num_levels * hue_idx - (density.max() / num_levels / 10)
+<                     if num_levels < 1:
+<                         num_levels = 1
+< 
+428,429c408,409
+<                     -self.offset - voffset + grid - density / num_levels * self.dwidth,
+<                     -self.offset - voffset + grid,
+---
+>                     -self.offset + grid - density * self.dwidth,
+>                     -self.offset + grid,

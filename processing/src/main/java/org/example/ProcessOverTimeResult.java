@@ -1,5 +1,6 @@
 package org.example;
 
+import org.apache.commons.math3.stat.descriptive.DescriptiveStatistics;
 import org.apache.commons.math3.stat.descriptive.moment.Mean;
 import org.apache.commons.math3.stat.descriptive.moment.StandardDeviation;
 import org.apache.commons.math3.stat.descriptive.rank.Median;
@@ -24,6 +25,11 @@ public class ProcessOverTimeResult {
     ArrayList<Integer> stdev_over_time_xs;
     ArrayList<Integer> median_over_time_xs;
 
+    ArrayList<Integer> q1_over_time_xs;
+    ArrayList<Double> q1_over_time_ys;
+    ArrayList<Integer> q3_over_time_xs;
+    ArrayList<Double> q3_over_time_ys;
+
     public ProcessOverTimeResult(int max_iters) {
         this.max_iters = max_iters;
         
@@ -42,6 +48,12 @@ public class ProcessOverTimeResult {
         median_over_time_xs = new ArrayList<>();
         median_over_time_ys = new ArrayList<>();
 
+        q1_over_time_xs = new ArrayList<>();
+        q1_over_time_ys = new ArrayList<>();
+
+        q3_over_time_xs = new ArrayList<>();
+        q3_over_time_ys = new ArrayList<>();
+
         this.median = new Median();
         this.mean = new Mean();
         this.stdev = new StandardDeviation();
@@ -53,6 +65,10 @@ public class ProcessOverTimeResult {
         this.store(stdev.evaluate(ysForAllSeeds), x, stdev_over_time_xs, stdev_over_time_ys);
         this.store(this.max(ysForAllSeeds), x, max_over_time_xs, max_over_time_ys);
         this.store(this.min(ysForAllSeeds), x, min_over_time_xs, min_over_time_ys);
+
+        DescriptiveStatistics da = new DescriptiveStatistics(ysForAllSeeds);
+        this.store(da.getPercentile(25), x, q1_over_time_xs, q1_over_time_ys);
+        this.store(da.getPercentile(75), x, q3_over_time_xs, q3_over_time_ys);
     }
 
     private void store(double y, Integer x, ArrayList<Integer> xs, ArrayList<Double> ys) {

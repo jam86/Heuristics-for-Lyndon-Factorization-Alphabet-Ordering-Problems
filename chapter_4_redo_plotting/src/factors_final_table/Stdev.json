@@ -22,24 +22,24 @@
     },
     "ModDuvals1Stdev": {
         "min": 2,
-        "max": 16,
-        "median": 4,
-        "mean": 4.552,
-        "std": 2.408
+        "max": 15,
+        "median": 2,
+        "mean": 3.294,
+        "std": 1.826
     },
     "ModDuvals3Stdev": {
         "min": 2,
-        "max": 15,
-        "median": 4,
-        "mean": 4.555,
-        "std": 2.516
+        "max": 14,
+        "median": 2,
+        "mean": 2.976,
+        "std": 1.582
     },
     "ModDuvalspStdev": {
         "min": 2,
-        "max": 17,
-        "median": 3,
-        "mean": 4.061,
-        "std": 2.516
+        "max": 16,
+        "median": 2,
+        "mean": 2.777,
+        "std": 1.412
     },
     "Swap1Stdev": {
         "min": 2,

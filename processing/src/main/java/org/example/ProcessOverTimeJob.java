@@ -2,10 +2,12 @@ package org.example;
 
 import java.util.ArrayList;
 import java.util.HashMap;
+import java.util.Iterator;
 import java.util.PriorityQueue;
 import java.util.concurrent.AbstractExecutorService;
 import java.util.concurrent.ExecutionException;
 import java.util.concurrent.Future;
+import java.util.stream.Collectors;
 
 class ProcessOverTimeJob implements Runnable, Comparable<ProcessOverTimeJob> {
     final int seq;
@@ -130,7 +132,9 @@ class ProcessOverTimeJob implements Runnable, Comparable<ProcessOverTimeJob> {
             int range_size = range.end - range.begin;
             for (int i = 0; i < range_size; i++) {
                 int part_num = 0;
-                for (String part_name : this.results_input[0].fitness_over_time_per_part.keySet()) {
+                // we must make sure that each part is in the same order each time so that we can do the stats test on it later as paired
+                for (Iterator<String> it = this.results_input[0].fitness_over_time_per_part.keySet().stream().sorted().iterator(); it.hasNext(); ) {
+                    String part_name = it.next();
                     // index into the array using (job.result_id * partition_size) + index_x
                     for (int result_num = 0; result_num < this.results_input.length; result_num++) {
                         ys_fitness[(result_num * max_parts) + part_num] = ys_for_all_seeds_fitness.get(part_name)[(result_num * partition_size) + i];
@@ -139,6 +143,7 @@ class ProcessOverTimeJob implements Runnable, Comparable<ProcessOverTimeJob> {
                     part_num += 1;
                 }
 
+                // add a list of each fitness/factors number per seed for all parts
                 overTimeResultFitness.add_ys(ys_fitness, i + range.begin);
                 overTimeResultFactors.add_ys(ys_factors, i + range.begin);
             }

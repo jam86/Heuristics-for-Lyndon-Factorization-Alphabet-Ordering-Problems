@@ -3,9 +3,9 @@
 mkdir joined_data_90
 mkdir split_plot_90
 
-declare -A y_labels=(["final"]="Fitness" ["fitness"]="Fitness" ["time"]="Function evaluations")
-declare -A fitness_type=(["min"]="minimization of the number of Lyndon factors" ["maxmin"]='difference between the maximum\nand minimum Lyndon factor lengths' ["stdev"]="standard deviation of the Lyndon factor lengths")
-declare -A titles=(["final"]="Final fitness value" ["fitness"]="Fitness at the threshold" ["time"]="Number of function evaluations to the threshold\n")
+declare -A y_labels=(["final"]="Fitness" ["fitness"]="Fitness" ["time"]="Function evaluations" ["fixed_fitness"]="Fitness" ["fixed_time"]="Function evaluations")
+declare -A fitness_type=(["min"]="minimization\nof the number of Lyndon factors" ["maxmin"]='difference between the\nmaximum and minimum Lyndon factor lengths' ["stdev"]="standard deviation\nof the Lyndon factor lengths")
+declare -A titles=(["final"]="Final fitness value" ["fitness"]="Fitness at the threshold" ["time"]="Number of function evaluations to the threshold" ["fixed_fitness"]="Fitness at the fixed threshold" ["fixed_time"]="Number of function evaluations to the fixed threshold")
 for a in `find 'processing_90_genomes'/* -type d`; do
 	echo "$a"
 	[ -d "$a" ] || continue

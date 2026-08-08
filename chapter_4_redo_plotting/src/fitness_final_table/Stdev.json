@@ -23,23 +23,23 @@
     "ModDuvals1Stdev": {
         "min": 0,
         "max": 15173.388,
-        "median": 32.96,
-        "mean": 70.259,
-        "std": 348.451
+        "median": 21.773,
+        "mean": 86.334,
+        "std": 407.692
     },
     "ModDuvals3Stdev": {
         "min": 0,
-        "max": 18906.25,
-        "median": 37.961,
-        "mean": 108.254,
-        "std": 366.999
+        "max": 21462.25,
+        "median": 45.02,
+        "mean": 257.623,
+        "std": 748.785
     },
     "ModDuvalspStdev": {
         "min": 0,
-        "max": 27374.122,
-        "median": 25,
-        "mean": 91.111,
-        "std": 401.178
+        "max": 33602.24,
+        "median": 34.992,
+        "mean": 247.88,
+        "std": 781.199
     },
     "Swap1Stdev": {
         "min": 0,

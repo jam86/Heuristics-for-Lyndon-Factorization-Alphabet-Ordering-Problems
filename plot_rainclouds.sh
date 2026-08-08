@@ -3,7 +3,7 @@
 mkdir split
 mkdir split_plot
 
-for f in out\ jar\ processing/*.json.gz; do
+for f in chapter_4_redo_plotting/out_jar_processing/*.json.gz; do
 	echo "$f"
 	[ -e "$f" ] || continue
 	
@@ -12,9 +12,9 @@ for f in out\ jar\ processing/*.json.gz; do
 	python3 filter.py "${f}" "split/${bf}"
 done
 
-declare -A y_labels=(["final"]="Fitness" ["fitness"]="Fitness" ["time"]="Function evaluations")
+declare -A y_labels=(["final"]="Fitness" ["fitness"]="Fitness" ["time"]="Function evaluations" ["fixed_fitness"]="Fitness" ["fixed_time"]="Function evaluations")
 declare -A fitness_type=(["MinFactor"]="minimization\nof the number of Lyndon factors" ["MaxMinDiff"]='difference between the\nmaximum and minimum Lyndon factor lengths' ["Stdev"]="standard deviation\nof the Lyndon factor lengths")
-declare -A titles=(["final"]="Final fitness value" ["fitness"]="Fitness at the threshold" ["time"]="Number of function evaluations to the threshold")
+declare -A titles=(["final"]="Final fitness value" ["fitness"]="Fitness at the threshold" ["time"]="Number of function evaluations to the threshold" ["fixed_fitness"]="Fitness at the fixed threshold" ["fixed_time"]="Number of function evaluations to the fixed threshold")
 for a in `find split/* -type d`; do
 	echo "$a"
 	[ -d "$a" ] || continue

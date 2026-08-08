@@ -24,22 +24,22 @@
         "min": 1,
         "max": 7,
         "median": 2,
-        "mean": 1.974,
-        "std": 0.644
+        "mean": 1.87,
+        "std": 0.786
     },
     "ModDuvals3MinFactor": {
         "min": 1,
         "max": 8,
-        "median": 2,
-        "mean": 1.917,
-        "std": 0.7
+        "median": 1,
+        "mean": 1.641,
+        "std": 0.859
     },
     "ModDuvalspMinFactor": {
         "min": 1,
-        "max": 6,
-        "median": 2,
-        "mean": 1.755,
-        "std": 0.653
+        "max": 9,
+        "median": 1,
+        "mean": 1.489,
+        "std": 0.803
     },
     "Swap1MinFactor": {
         "min": 1,
