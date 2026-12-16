@@ -2,7 +2,7 @@
 
 Licence code as Apache-2.0. Data as [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-Data is available at [Zenodo](10.5281/zenodo.25091284).
+Data is available at [Zenodo](https://doi.org/10.5281/zenodo.25091284).
 
 
 ## Selected genomes
