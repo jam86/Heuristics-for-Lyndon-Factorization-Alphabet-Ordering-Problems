@@ -2,6 +2,8 @@
 
 Licence code as Apache-2.0. Data as [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
+Data is available at [Zenodo](10.5281/zenodo.25091284).
+
 
 ## Selected genomes
 
@@ -18,7 +20,7 @@ See the seeds file
 ## Patching
 
 Download [Duval.java](https://github.com/thomasamills/LyndonEvolve/blob/e1612f235196a14d38057c6558af8074ed29bec4/src/thomas/mills/lyndon/factorization/Duval.java)
-to lyndon_factor_experiments_new/src and apply the patch in that directory.
+to lyndon_factor_experiments_new/src/duval and apply the patch in that directory.
 
 Eg: `patch Duval.java Duval.java.patch -o Duval.java`
 
